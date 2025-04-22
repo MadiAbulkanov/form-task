@@ -1,4 +1,9 @@
 body {
   font-family: $font-family-primary;
-  margin: 0;
+  margin: 30px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
 }

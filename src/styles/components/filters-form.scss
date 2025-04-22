@@ -1,0 +1,38 @@
+.filters-form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  border: 1px solid $c-form-border;
+  border-radius: 4px;
+  padding: 20px;
+}
+
+.buttons-wrap {
+  flex-basis: 100%;
+  margin-top: 20px;
+}
+
+.button {
+  padding: 10px 25px;
+  cursor: pointer;
+  border: 1px solid $c-btn-border;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.reset-button {
+  margin-right: 10px;
+
+  &:hover {
+    background-color: $c-reset-btn-bg-hover;
+  }
+}
+
+.submit-button {
+  background-color: $c-submit-btn-bg;
+
+  &:hover {
+    background-color: $c-submit-btn-bg-hover;
+  }
+}
